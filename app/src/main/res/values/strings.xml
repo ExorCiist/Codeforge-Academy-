@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CodeForge Academy</string>
+    <string name="app_subtitle">Zero to APK &amp; AI Apps — Simple Hinglish mein</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_modules">Modules</string>
+    <string name="nav_practice">Practice Lab</string>
+    <string name="nav_viva">Voice Exam</string>
+    <string name="suno_read_aloud">Read Aloud</string>
+    <string name="suno_stop">Stop Audio</string>
+    <string name="copy_yaml">Copy YAML</string>
+    <string name="copied_snackbar">Code copy ho gaya! Ab GitHub par paste kar sakte ho.</string>
+</resources>

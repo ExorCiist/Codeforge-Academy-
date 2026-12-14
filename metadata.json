@@ -1,0 +1,6 @@
+{
+  "name": "CodeForge Academy",
+  "description": "CodeForge: Zero to APK & AI Apps — Learn coding basics, React, Git, GitHub Actions, Android APK builds, and AI chat app architecture in simple Hinglish with interactive Practice Labs and Voice Viva exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
