@@ -101,12 +101,12 @@ The repository includes an automated workflow at `.github/workflows/build-apk.ym
   5. Builds `app-debug.apk` and uploads it as the **`CodeForge-Academy-APK`** artifact.
 
 - **Signed Release APK & Play Store `.aab` (`v*` tags or manual `workflow_dispatch`):**
-  Add these secrets in **GitHub Repository → Settings → Secrets and variables → Actions**:
-  - `KEYSTORE_BASE64`: Base64-encoded contents of your release `.jks` keystore file
-  - `STORE_PASSWORD`: Keystore password
-  - `KEY_PASSWORD`: Key alias password (for alias `upload`)
-
-  Then push a version tag (e.g., `git tag v1.0.0 && git push origin v1.0.0`) or run the workflow manually with release build enabled to generate **`CodeForge-Academy-Release-Bundle`**.
+  On any `v*` tag or GitHub Release (e.g., `v1.0.0`), the workflow builds `app-release.apk` and `app-release.aab`, uploads **`CodeForge-Academy-Release-Bundle`**, and attaches both files directly to the GitHub Release.
+  - For Google Play Store uploads, add these secrets in **GitHub Repository → Settings → Secrets and variables → Actions**:
+    - `KEYSTORE_BASE64`: Base64-encoded contents of your release `.jks` keystore file
+    - `STORE_PASSWORD`: Keystore password
+    - `KEY_PASSWORD`: Key alias password (for alias `upload`)
+  - If these secrets are not yet configured, CI automatically generates a temporary signing keystore so release test builds and GitHub Releases still succeed without failing.
 
 ---
 
